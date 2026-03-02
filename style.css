@@ -1,0 +1,18 @@
+<style>
+  .box {
+    width: 200px;         /* Sets the width of the boxes */
+    height: 150px;        /* Sets the height of the boxes */
+    padding: 20px;        /* Adds space inside the boxes */
+    margin-bottom: 20px;  /* Adds space between the boxes */
+    border: 1px solid #333; /* Adds a border for definition */
+  }
+
+  .red-bg {
+    background-color: red;
+  }
+
+  .blue-bg {
+    background-color: blue;
+    color: white; /* Ensures text is readable against the blue background */
+  }
+</style>
